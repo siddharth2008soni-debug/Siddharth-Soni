@@ -1,0 +1,6 @@
+{
+  "name": "PRADEEP JEWELLERS",
+  "description": "An ultra-premium, interactive luxury jewelry eCommerce website featuring curated collections, private appointment bookings, dynamic filters, and a seamless checkout experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
